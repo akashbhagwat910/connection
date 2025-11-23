@@ -11,9 +11,12 @@ git init
 git status
 git add .
 abcd
-git config --global user.name "Nishu"
-git config --global user.email "nishu@gmail.com"
+git config  user.name "Nishu"
+git config  user.email "nishu@gmail.com"
 
 git remote add origin https://github.com/akashbhagwat910/connection.git
 
-
+git commit -m "first commit"
+ git branch main
+ git checkout main
+ git push -u origin main
